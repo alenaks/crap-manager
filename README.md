@@ -1,13 +1,13 @@
-# Keep Up
+# Slop Manager
 
-A small browser game about keeping model request queues moving. Drag machines between models and keep the queues from filling up.
+A small browser game about keeping AI requests moving. Reassign machines between models, keep the queues from filling up, and meet a crab growing from bits to AI accelerators.
 
-Ten levels, three difficulty settings, and a crab learning its way from bits to AI accelerators.
+Ten levels with one progression. Request Lab lets you build your own traffic scenario and watch model traffic and its total live.
 
 ## Play
 
-Open `index.html` in a browser, or visit the GitHub Pages link in this repository. No installation, account or paid service is required. Progress is stored in your browser.
+Open `index.html` in a browser, or visit https://alenaks.github.io/keep-up/. No installation, account or paid service is required. Progress is stored in your browser.
 
 ## Publish
 
-GitHub Pages serves the root of the `main` branch. The game is entirely contained in `index.html`.
+GitHub Pages serves the root of the `main` branch. The game, including the crab favicon, is entirely contained in `index.html`.
