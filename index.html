@@ -356,74 +356,74 @@ const SLOTH_LESSONS=[
 ];
 const SLOTH_PERSONAS=[
  {
-  "name": "Clueless intern",
+  "name": "Bitty",
   "color": "#B79B7B",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the clueless intern. My bit is 0 or 1. I have been asked to circle back."
+  "say": "I'm Bitty, the bit sloth! My whole world is 0 or 1."
  },
  {
-  "name": "Reluctant employee",
+  "name": "Switch",
   "color": "#AA8C70",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the reluctant employee. A transistor is a tiny controlled switch. Mine is set to reluctant."
+  "say": "I'm Switch! My transistor is a tiny controlled switch. Click: off. Click: on."
  },
  {
-  "name": "Competent worker",
+  "name": "Andie",
   "color": "#BC9A75",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the competent worker. My AND gate says 1 only when BOTH inputs say 1. Finally, clear requirements."
+  "say": "I'm Andie! My AND gate says 1 only when BOTH inputs say 1."
  },
  {
-  "name": "Overworked specialist",
+  "name": "Abacus",
   "color": "#A88972",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the overworked specialist. My adder says 1 + 1 = 10. My coffee says keep going."
+  "say": "I'm Abacus! My adder does binary maths. 1 + 1 = 10. Both paws checked."
  },
  {
-  "name": "Senior slop analyst",
+  "name": "Zip",
   "color": "#B69C80",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the senior slop analyst. My processor fetches, decodes and executes. I mostly squint at dashboards."
+  "say": "I'm Zip! My processor carries out instructions. Fetch, decode, execute!"
  },
  {
-  "name": "Middle management",
+  "name": "Pixel",
   "color": "#AE9276",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm middle management. My computer brings processing, memory, input and output together. I scheduled a meeting about it."
+  "say": "I'm Pixel! My computer brings a processor, memory, input and output together."
  },
  {
-  "name": "Corporate schemer",
+  "name": "Ping",
   "color": "#B79A77",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the corporate schemer. My network exchanges messages. Some of them are about the reorg."
+  "say": "I'm Ping! My network lets computers send messages to each other."
  },
  {
-  "name": "Slop executive",
+  "name": "Root",
   "color": "#A88B70",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the slop executive. My server receives requests and sends responses. My assistant handles the follow-ups."
+  "say": "I'm Root! My server receives requests and sends responses."
  },
  {
-  "name": "Slop overlord",
+  "name": "Patch",
   "color": "#AA866B",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the slop overlord. My cluster shares work across computers. Delegation has gone extremely well."
+  "say": "I'm Patch! My cluster shares work across connected computers."
  },
  {
-  "name": "Supreme slop deity",
+  "name": "Tera",
   "color": "#C1A174",
   "shade": "#725C49",
   "ink": "#302C2A",
-  "say": "I'm the supreme slop deity. My AI accelerator speeds up matrix calculations. I have achieved inner parallelism."
+  "say": "I'm Tera! My AI accelerator speeds up matrix calculations."
  }
 ];
 let slothDemoStep=0,slothDemoTimer=null,slothSpeechAnchor=null;
@@ -478,17 +478,17 @@ const lid=(x,y,tilt=0)=>line(`M${x-8} ${y+tilt}q8 4 16 0`,nose,2.5);
 const eye=(x,y,dx=0)=>`${dot(x+dx,y,3.1,nose)}${dot(x+dx+.8,y-1,1,'#fff3d8')}`;
 let eyes='',mouth='',accessory='',armProp='';
 if(stage===1){eyes=lid(51,112)+`${line('M75 112q7-6 14 0',nose,2.5)}${dot(82,114,2.1,nose)}`;mouth=`<ellipse cx="67" cy="129" rx="3" ry="4" fill="${nose}"/>`;accessory=`${rect(56,153,24,16,'#a6c9c3',3)}${text(68,164,'?',ink,11)}`;}
-if(stage===2){eyes=lid(51,113)+lid(82,113);mouth=line('M61 130h14',nose,2.2);}
-if(stage===3){eyes=eye(51,113)+eye(82,113);mouth=line('M61 130q10 4 17-3',nose,2.3);}
-if(stage===4){eyes=lid(51,114)+lid(82,114);mouth=line('M62 131q5-2 10 0',nose,2);accessory=line('M44 122h11m20 0h11','#b88c78',2);armProp=`<g class="sloth-coffee">${rect(112,139,23,27,'#e7b69e',4)}${line('M135 145q13-1 9 13h-9','#e7b69e',4)}${text(123,157,'01',ink,9)}${line('M118 133q-5-5 0-10m9 10q-5-5 0-10','#e6ddc8',2,'class="coffee-steam"')}</g>`;}
+if(stage===2){eyes=lid(51,113)+lid(82,113);mouth=line('M61 130h14',nose,2.2);accessory=`<path d="M29 91q3-30 37-30t38 30z" fill="#8AAEBB" stroke="#304956" stroke-width="2"/>${rect(27,84,79,13,'#BCD1D1',5)}${line('M44 68v15m13-19v19m14-19v19m13-16v16','#5b8294',2)}`;}
+if(stage===3){eyes=eye(51,113)+eye(82,113);mouth=line('M61 130q10 4 17-3',nose,2.3);accessory=`<path d="M34 92q33-13 66 0l-1 9q-32-10-65-1z" fill="#D7A1A5" stroke="#6d4b51" stroke-width="1.5"/><path d="M98 94l20-9-8 14 10 10-21-7z" fill="#D7A1A5"/>`;}
+if(stage===4){eyes=lid(51,114)+lid(82,114);mouth=line('M62 131q5-2 10 0',nose,2);eyes+=line('M44 122h11m20 0h11','#b88c78',2);armProp=`<g class="sloth-coffee">${rect(112,139,23,27,'#e7b69e',4)}${line('M135 145q13-1 9 13h-9','#e7b69e',4)}${text(123,157,'01',ink,9)}${line('M118 133q-5-5 0-10m9 10q-5-5 0-10','#e6ddc8',2,'class="coffee-steam"')}</g>`;}
 if(stage===5){eyes=eye(51,113)+eye(82,113);mouth=line('M61 131q7 4 14-1',nose,2);accessory=`<g fill="none" stroke="#293e50" stroke-width="3"><rect x="37" y="103" width="28" height="22" rx="7"/><rect x="69" y="103" width="28" height="22" rx="7"/><path d="M65 111h4"/></g>${line('M42 106l6 4m26-4 6 4','#fff3d8',1.5)}`;}
 if(stage===6){eyes=lid(51,112)+eye(82,113);mouth=line('M61 130q7 5 14 0',nose,2);accessory=`<path d="M57 148l10 9 11-9" fill="none" stroke="#eddfc6" stroke-width="5"/><path d="M64 153h7l2 6-5 18-6-18z" fill="#7ca9bb" stroke="#334c5b" stroke-width="1.5"/>`;}
-if(stage===7){eyes=eye(51,113,4)+eye(82,113,4)+line('M41 103l16 2m19-4 15 3',nose,2.3);mouth=line('M61 131q8 1 16-4',nose,2.2);}
+if(stage===7){eyes=eye(51,113,4)+eye(82,113,4)+line('M41 103l16 2m19-4 15 3',nose,2.3);mouth=line('M61 131q8 1 16-4',nose,2.2);accessory=`${line('M27 113q-3-40 40-40t40 40','#344f63',6)}${rect(20,103,12,25,'#91B8CF',5)}${rect(102,103,12,25,'#91B8CF',5)}${line('M108 124q-1 14-23 13','#91B8CF',3)}${rect(77,133,12,7,'#d9e7dd',3)}`;}
 if(stage===8){eyes='';mouth=line('M61 130q7 4 15-1',nose,2.4);accessory=`<g stroke="#e0c794" stroke-width="1.7"><path d="M34 103h30l-2 18q-14 8-24-1zM70 103h30l-5 17q-12 9-24 0z" fill="#202c3a"/><path d="M64 109h6"/></g>${line('M40 107l13 7m23-7 12 7','#6c8d9f',2)}`;}
-if(stage===9){eyes=lid(51,111,-2)+lid(82,111,2);mouth=`<path d="M52 126q16 9 33-2-3 19-17 16-11-1-16-14" fill="${nose}"/><path d="M56 128q13 5 25-1l-3 5q-10 4-19 0z" fill="#f5e6cd"/>`;accessory=`${line('M42 102l16 4m17-1 15-4',nose,3)}${rect(57,153,22,13,'#374b60',3)}${text(68,163,'root','#bcd9c9',7)}`;}
-if(stage===10){eyes=lid(51,113)+lid(82,113);mouth=line('M57 128q10 11 21 0',nose,2.7);accessory=`<g class="sloth-halo"><ellipse cx="67" cy="65" rx="33" ry="8" fill="none" stroke="#E9BF63" stroke-width="5"/><ellipse cx="67" cy="65" rx="33" ry="8" fill="none" stroke="#FFE7AA" stroke-width="1.2"/>${line('M23 57l-4-3m93 0 4-3M67 44v-6','#e9bf63',2)}</g>${line('M48 155q19 16 38 0','#e6cf9f',3)}`;}
+if(stage===9){eyes=lid(51,111,-2)+lid(82,111,2);mouth=`<path d="M52 126q16 9 33-2-3 19-17 16-11-1-16-14" fill="${nose}"/><path d="M56 128q13 5 25-1l-3 5q-10 4-19 0z" fill="#f5e6cd"/>`;eyes+=line('M42 102l16 4m17-1 15-4',nose,3);accessory=`<path d="M34 85l-5-24 22 13 16-23 17 23 21-13-5 24z" fill="#D5AF62" stroke="#74582A" stroke-width="2"/>${rect(33,82,68,9,'#EED294',3)}${dot(67,74,4,'#91bfc2')}`;}
+if(stage===10){eyes=lid(51,113)+lid(82,113);mouth=line('M57 128q10 11 21 0',nose,2.7);accessory=`<g class="sloth-halo"><ellipse cx="67" cy="65" rx="33" ry="8" fill="none" stroke="#E9BF63" stroke-width="5"/><ellipse cx="67" cy="65" rx="33" ry="8" fill="none" stroke="#FFE7AA" stroke-width="1.2"/>${line('M23 57l-4-3m93 0 4-3M67 44v-6','#e9bf63',2)}</g>`;}
 const headTilt=[-7,3,-3,6,-2,2,-5,0,-4,0][stage-1];
-return `<svg viewBox="0 0 240 200" aria-hidden="true" data-sloth-form="${stage}" data-personality="${persona.name}"><g class="sloth-character"><ellipse cx="119" cy="185" rx="105" ry="7" fill="#050e17" opacity=".25"/><g class="sloth-shell" transform="translate(96 1) scale(.88)">${back}${gear}</g><g class="sloth-flesh"><ellipse cx="68" cy="153" rx="34" ry="32" fill="${fur}" stroke="${dark}" stroke-width="2"/><ellipse cx="67" cy="159" rx="22" ry="22" fill="#D2B996"/><g class="sloth-arm-left">${line('M43 142q-16 12-7 28l16 3',fur,15)}${line('M46 170l-2 6m7-5-1 6','#f2dfbc',2)}</g><g class="sloth-arm-right">${line(stage===4?'M92 144q10 14 24 11':'M92 145q16 17 31 5',fur,14)}${line(stage===4?'M114 151v7m5-7v7':'M118 146l2 7m3-9 2 7','#f2dfbc',2)}</g>${line('M50 178l-11 4m45-4 11 4',fur,15)}${line('M36 182v3m5-4v4m52-4v4m5-3v3','#f2dfbc',2)}<g class="sloth-head" transform="rotate(${headTilt} 67 112)"><ellipse cx="67" cy="111" rx="43" ry="36" fill="${fur}" stroke="${dark}" stroke-width="2"/><path d="M30 103q4-22 26-14l11 8 12-8q21-7 26 14l-4 23q-10 20-34 19-25 0-36-20z" fill="${face}"/><path d="M34 103q11-13 26-1l-4 22q-12 6-22-9zM100 103q-11-13-26-1l4 22q12 6 22-9z" fill="${mask}"/>${line('M52 82l6-7m6 6 5-8m4 8 7-6',fur,4)}<g class="sloth-eyes">${eyes}</g><ellipse cx="67" cy="121" rx="5.5" ry="4" fill="${nose}"/>${mouth}</g>${accessory}${armProp}</g><g class="sloth-sparks">${line('M17 89l-5-3m111-20 5-5M17 150h-6m124-24h7','#f7d58a',2)}</g></g></svg>`}
+return `<svg viewBox="0 0 240 200" aria-hidden="true" data-sloth-form="${stage}" data-personality="${persona.name}"><g class="sloth-character"><ellipse cx="119" cy="185" rx="105" ry="7" fill="#050e17" opacity=".25"/><g class="sloth-shell" transform="translate(96 1) scale(.88)">${back}${gear}</g><g class="sloth-flesh"><ellipse cx="68" cy="153" rx="34" ry="32" fill="${fur}" stroke="${dark}" stroke-width="2"/><ellipse cx="67" cy="159" rx="22" ry="22" fill="#D2B996"/><g class="sloth-arm-left">${line('M43 142q-16 12-7 28l16 3',fur,15)}${line('M46 170l-2 6m7-5-1 6','#f2dfbc',2)}</g><g class="sloth-arm-right">${line(stage===4?'M92 144q10 14 24 11':'M92 145q16 17 31 5',fur,14)}${line(stage===4?'M114 151v7m5-7v7':'M118 146l2 7m3-9 2 7','#f2dfbc',2)}</g>${line('M50 178l-11 4m45-4 11 4',fur,15)}${line('M36 182v3m5-4v4m52-4v4m5-3v3','#f2dfbc',2)}<g class="sloth-head" transform="rotate(${headTilt} 67 112)"><ellipse cx="67" cy="111" rx="43" ry="36" fill="${fur}" stroke="${dark}" stroke-width="2"/><path d="M30 103q4-22 26-14l11 8 12-8q21-7 26 14l-4 23q-10 20-34 19-25 0-36-20z" fill="${face}"/><path d="M34 103q11-13 26-1l-4 22q-12 6-22-9zM100 103q-11-13-26-1l4 22q12 6 22-9z" fill="${mask}"/>${line('M52 82l6-7m6 6 5-8m4 8 7-6',fur,4)}<g class="sloth-eyes">${eyes}</g><ellipse cx="67" cy="121" rx="5.5" ry="4" fill="${nose}"/>${mouth}</g><g class="sloth-accessory" data-accessory="${['badge','beanie','bandana','coffee','glasses','tie','headset','sunglasses','crown','halo'][stage-1]}">${accessory}${armProp}</g></g><g class="sloth-sparks">${line('M17 89l-5-3m111-20 5-5M17 150h-6m124-24h7','#f7d58a',2)}</g></g></svg>`}
 
 function renderSloth(){hideSlothSpeech();slothDemoStep=0;const stage=slothStage(),button=$('mascot');button.classList.remove('sloth-tap');button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls','slothSpeech');button.innerHTML=slothSVG(stage);button.setAttribute('aria-label',`Level ${stage}: ${SLOTH_FORMS[stage-1]}. Click to meet ${SLOTH_PERSONAS[stage-1].name}.`);button.title=SLOTH_PERSONAS[stage-1].name+" - click to say hello"}
 $('mascot').onclick=()=>{if(!$('slothSpeech').hidden){hideSlothSpeech();return}const stage=slothStage(),button=$('mascot');slothDemoStep=stage<=4?(slothDemoStep+1)%(stage<=2?2:4):(slothDemoStep+1)%3;button.classList.remove('sloth-tap');button.innerHTML=slothSVG(stage,slothDemoStep);void button.offsetWidth;button.classList.add('sloth-tap');const detail=stage===1?`Bit value ${slothDemoStep}.`:stage===2?`Control ${slothDemoStep}, output ${slothDemoStep}.`:stage===3?`Inputs ${(slothDemoStep>>1)&1} and ${slothDemoStep&1}, output ${((slothDemoStep>>1)&1)&(slothDemoStep&1)}.`:stage===4?`Inputs ${(slothDemoStep>>1)&1} and ${slothDemoStep&1}; binary sum ${(((slothDemoStep>>1)&1)+(slothDemoStep&1)).toString(2)}.`:SLOTH_LESSONS[stage-1];button.setAttribute('aria-label',`${SLOTH_FORMS[stage-1]}. ${detail} Click to meet ${SLOTH_PERSONAS[stage-1].name}.`);speakSloth(button)};
