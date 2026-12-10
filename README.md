@@ -1,6 +1,6 @@
 # Slop Manager
 
-A small browser game about keeping AI requests moving. Reassign machines between models, keep the queues from filling up, and meet a crab growing from bits to AI accelerators.
+A small browser game about keeping AI requests moving. Reassign machines between models, keep the queues from filling up, and meet a sloth climbing the corporate ladder from clueless intern to supreme slop deity, with computing hardware growing from bits to AI accelerators.
 
 Ten levels with one progression. Request Lab lets you build your own traffic scenario and watch model traffic and its total live.
 
