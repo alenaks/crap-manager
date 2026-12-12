@@ -36,3 +36,9 @@ Progress and Request Lab scenarios stay in browser local storage. Keep the exist
 Winning level N earns 10 × N chips the first time its chip reward is claimed, then N chips on subsequent wins. Losses earn nothing. The wallet and reward claims save alongside existing local progress. Players with older saves can still claim their first chip reward for each level.
 
 A spare machine starts at 8 + 2 × (N − 1) chips, increasing by 4 for each machine bought in the current round. Six extra queue slots start at 3 + (N − 1) chips, increasing by 2 for each upgrade to that model in the current round (up to 96 slots). Purchases are available before starting, while running, and while paused. They expire on restarting, replaying, switching levels, or reloading; spent chips are not refunded. Reset game clears both progress and the chip wallet. Request Lab remains independent of the campaign economy.
+
+## Purchase regression checks
+
+Run `node tests/chips.cjs` (no dependencies). This covers rewards, repeat claims, prices, affordability, saved balances, round-only upgrades, queue limits, selection preservation, and stable purchase contents across repeated renders.
+
+For browser verification, press and hold each purchase button for 200–350 ms before releasing, before starting and while running or paused. Each press must buy exactly once; also check Enter/Space, insufficient-balance messages, and dragging the new spare machine. The game must not rebuild a purchase button's contents on every animation render: replacing a pressed child can cancel a real click.
